@@ -4,19 +4,19 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "Hi, welcome to this blog. My name is Vaibhav Madaan, guess you know this by now.\nI’ve spent 14+ years in Learning & Development, including at Flipkart, Myntra and Goibibo. My work has always been about taking something complex and making it easy to learn.\nNow I’m applying that to myself. I’m learning AI engineering, from Python and data to LLMs and the systems built on them, on the way to building AI products that teams actually use."
+    "text": "Hi, welcome to my website. I’m Vaibhav Madaan, and I’m learning to build AI products.\nI’ve spent 14+ years in Learning & Development, including at Flipkart, Myntra and Goibibo. My work has always been about taking something complex and making it easy to learn.\nNow I’m applying that to myself. I’m learning AI engineering, from Python and data to LLMs and the systems built on them, on the way to building AI products that people actually use."
   },
   {
-    "objectID": "about.html#about-this-blog",
-    "href": "about.html#about-this-blog",
+    "objectID": "about.html#about-this-website",
+    "href": "about.html#about-this-website",
     "title": "About",
-    "section": "About this blog",
-    "text": "About this blog\nThis is where I learn in public. Every post starts from my own understanding, gets checked, and every code example in it has been run. Expect technical notes from what I’m learning, build logs from what I’m making, and pieces on where AI and learning meet."
+    "section": "About this website",
+    "text": "About this website\nThis is where I learn in public and document my journey. The projects I build live here, and I write posts for myself and for anyone else learning AI engineering.\nEvery project starts from a real problem, and each one comes with a live demo, its code on GitHub, and a short write-up: what I built, the decisions I made, what broke, and what I learned.\nEvery post starts from my own understanding, gets checked, and every code example in it has been run. Expect technical notes from what I’m learning, build logs from what I’m making, and pieces on where AI and learning meet."
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Vaibhav Madaan - Blog",
+    "title": "Articles",
     "section": "",
     "text": "No matching items"
   }
